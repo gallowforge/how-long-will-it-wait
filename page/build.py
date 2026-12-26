@@ -152,11 +152,11 @@ def typ(s):
     s = re.sub(r"([#$@<>\\])", r"\\\1", s)
     s = re.sub(r"`([^`]+)`", lambda m: "#raw(" + json.dumps(m[1].replace("\\", ""), ensure_ascii=False) + ")", s)
     s = re.sub(r"\*([^*]+)\*", r"#emph[\1]", s)
-    return s.replace("[doi]", f'#link("{W.STUDY[1]}")[{W.STUDY[2]}]').replace("[here]", f'#link("{W.HERE[0]}")[{W.HERE[1]}]')
+    return s.replace("[doi]", f'#link("{W.STUDY[1]}")[{W.STUDY[2]}]').replace("[data]", f'#link("{W.STUDY_DATA[0]}")[{W.STUDY_DATA[1]}]').replace("[here]", f'#link("{W.HERE[0]}")[{W.HERE[1]}]')
 
 
 notes = [(h, t.format(**V)) for h, t in W.NOTES]
-plainly = " ".join([W.TITLE, W.SUB.format(**V), *(f"{h} {t}" for h, t in notes)]).replace("[doi]", W.STUDY[2]).replace("[here]", W.HERE[1])
+plainly = " ".join([W.TITLE, W.SUB.format(**V), *(f"{h} {t}" for h, t in notes)]).replace("[doi]", W.STUDY[2]).replace("[data]", W.STUDY_DATA[1]).replace("[here]", W.HERE[1])
 count = len(plainly.split())
 print(count, "words")
 assert count <= W.LIMIT, f"{count} words, the limit is {W.LIMIT}"

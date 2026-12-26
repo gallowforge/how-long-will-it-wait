@@ -7,10 +7,11 @@ STATE = "Reference chart, not peer reviewed"
 ABOUT = "Of {n} HTTP clients with no timeout set, {still} were still waiting after {watch} when the server said nothing."
 ENDS = "ends the whole program, not only the call"
 STUDY = ("A Timeout Is Not a Deadline", "https://doi.org/10.5281/zenodo.24447081", "doi:10.5281/zenodo.24447081")
+STUDY_DATA = ("https://doi.org/10.5281/zenodo.24447083", "doi:10.5281/zenodo.24447083")
 HERE = ("https://github.com/gallowforge/how-long-will-it-wait", "github.com/gallowforge/how-long-will-it-wait")
-# each note: a heading and its text; *…* is set in italics, `…` as code, [doi] is the link to the study, [here] the link to the data and code
+# each note: a heading and its text; *…* is set in italics, `…` as code, [doi] and [data] are the links to the study's code and data, [here] the link to the data and code
 NOTES = [
-    ("Credit", "Violetta Pidvolotska had already measured that most default calls do not end within 330 s on a dripping answer, and that a limit between bytes does not stop it (code and data for “A Timeout Is Not a Deadline”: [doi]). "
+    ("Credit", "Violetta Pidvolotska had already measured that most default calls do not end within 330 s on a dripping answer, and that a limit between bytes does not stop it (for “A Timeout Is Not a Deadline”, code: [doi], data: [data]). "
                "We read its repository, not the manuscript. This page adds {more} clients, a watch of {watch}, two more kinds of silence, and a tested line each. {differ}"),
     ("What to do", "Limit the whole call: use the line in the table with your own number, and cancel alarms and timers after the call, as shown. {usual} Honest slow answers are cut as well. "
                    "`alarm` needs Unix, `pcntl_alarm` is for command-line PHP, and Ruby’s `Timeout` can interrupt cleanup code. HttpURLConnection: no gentle limit found; better use HttpClient. {java}"),

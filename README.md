@@ -1,6 +1,6 @@
 # How long will it wait?
 
-36 HTTP clients, called with no timeout set, and a server that goes silent. Violetta Pidvolotska had already measured that most default calls do not end within 330 s on a dripping answer, and that a limit between bytes does not stop it (code and data for "A Timeout Is Not a Deadline": [doi:10.5281/zenodo.24447081](https://doi.org/10.5281/zenodo.24447081)). This chart adds 23 clients, a watch of 5.5 hours, two more kinds of silence, and one tested line for each client that ends the call.
+36 HTTP clients, called with no timeout set, and a server that goes silent. Violetta Pidvolotska had already measured that most default calls do not end within 330 s on a dripping answer, and that a limit between bytes does not stop it (for "A Timeout Is Not a Deadline", code: [doi:10.5281/zenodo.24447081](https://doi.org/10.5281/zenodo.24447081), data: [doi:10.5281/zenodo.24447083](https://doi.org/10.5281/zenodo.24447083)). This chart adds 23 clients, a watch of 5.5 hours, two more kinds of silence, and one tested line for each client that ends the call.
 
 **The chart:** [one sheet, PDF](public/how-long-will-it-wait.pdf). Reference chart, not peer reviewed.
 

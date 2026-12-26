@@ -69,7 +69,7 @@ CSS = """
 def code(s):
     s = esc(s)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
-    return s.replace("[doi]", f'<a href="{W.STUDY[1]}">{W.STUDY[2]}</a>').replace("[here]", f'<a class="repo" href="{W.HERE[0]}">{W.HERE[1]}</a>')
+    return s.replace("[doi]", f'<a href="{W.STUDY[1]}">{W.STUDY[2]}</a>').replace("[data]", f'<a href="{W.STUDY_DATA[0]}">{W.STUDY_DATA[1]}</a>').replace("[here]", f'<a class="repo" href="{W.HERE[0]}">{W.HERE[1]}</a>')
 
 
 def became(p):
