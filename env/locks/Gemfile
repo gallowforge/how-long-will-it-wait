@@ -1,0 +1,5 @@
+source "https://rubygems.org"
+gem "faraday", "2.17.0"
+gem "excon", "1.24.0"
+gem "httpclient", "2.11.0"
+gem "httparty", "0.25.1"

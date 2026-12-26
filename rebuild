@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# ./rebuild   the numbers, the tests, the sheet and the web page again, from the recorded runs
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"; export PYTHONDONTWRITEBYTECODE=1
+runs=data/raw
+if [ -f data/recorded.tar.xz ]; then runs=$(mktemp -d); trap 'rm -r "$runs"' EXIT; tar -xf data/recorded.tar.xz -C "$runs"; fi
+python3 selection/select.py | tail -1
+python3 analyse.py "$runs" data/pairs.json
+python3 judge.py | cut -c1-20
+python3 tests/test_truth.py; python3 tests/test_page.py
+page/build

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 23, in <module>
+    else: call(*{"idle3": (3,), "cut": (3,), "whole4": (3, 4), "never": (None,)}[how])
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lab/harness/planted.py", line 11, in call
+    s.settimeout(left()); d = s.recv(65536)
+                              ~~~~~~^^^^^^^
+TimeoutError: timed out

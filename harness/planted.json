@@ -1,0 +1,38 @@
+{
+ "idle3": {
+  "name": "idle3",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py idle3 {url}"
+ },
+ "whole4": {
+  "name": "whole4",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py whole4 {url}"
+ },
+ "again": {
+  "name": "again",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py again {url}"
+ },
+ "cut": {
+  "name": "cut",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py cut {url}"
+ },
+ "never": {
+  "name": "never",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py never {url}"
+ },
+ "leaves": {
+  "name": "leaves",
+  "lang": "planted",
+  "from": "planted",
+  "run": "/usr/bin/python3 -I /lab/harness/planted.py leaves {url}"
+ }
+}

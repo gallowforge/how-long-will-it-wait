@@ -1,0 +1,11 @@
+The text, data and figures of this repository are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The programs are under the MIT licence (LICENSE-CODE.txt): everything in clients/, harness/ and tests/, all .py and .sh files, the commands without an ending (box, night, rebuild, run, page/build), and paper-kit/ but for the
+parts named below.
+
+Parts by others:
+
+- data/theirs/table_ix.csv: by Violetta Pidvolotska, under CC BY 4.0; its README says where it comes from.
+- paper-kit/fonts/: Geist, JetBrains Mono and Source Serif 4, under the SIL Open Font Licence 1.1; its text lies beside them.
+- paper-kit/styles/ieee.csl: from the Citation Style Language project, under CC BY-SA 3.0.

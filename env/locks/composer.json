@@ -1,0 +1,6 @@
+{
+    "require": {
+        "guzzlehttp/guzzle": "8.8.1",
+        "symfony/http-client": "8.2.2"
+    }
+}

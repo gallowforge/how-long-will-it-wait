@@ -1,0 +1,268 @@
+{
+ "built in": {
+  "Shell": [
+   "curl",
+   "wget"
+  ],
+  "Python": [
+   "urllib.request"
+  ],
+  "Node.js": [
+   "fetch",
+   "http.get"
+  ],
+  "Go": [
+   "net/http"
+  ],
+  "Java": [
+   "HttpClient",
+   "HttpURLConnection"
+  ],
+  "Rust": [],
+  "Ruby": [
+   "Net::HTTP"
+  ],
+  "PHP": [
+   "file_get_contents",
+   "curl extension"
+  ],
+  ".NET": [
+   "HttpClient"
+  ],
+  "Perl": [
+   "HTTP::Tiny"
+  ]
+ },
+ "third party": {
+  "Python": {
+   "source": "downloads in 30 days, PyPI (top-pypi-packages, 1 December 2026)",
+   "counts": {
+    "urllib3": 1580136593,
+    "requests": 1475670244,
+    "httpx": 836336898,
+    "httpcore": 823069265,
+    "aiohttp": 560918969,
+    "httplib2": 126866444,
+    "curl-cffi": 34330574,
+    "niquests": 1644813
+   },
+   "in": [
+    "urllib3",
+    "requests",
+    "httpx",
+    "aiohttp"
+   ],
+   "out": {
+    "httpcore": "engine: its page sends authors of programs to a higher client",
+    "httplib2": "8% of the first",
+    "curl-cffi": "2% of the first",
+    "niquests": "0% of the first"
+   }
+  },
+  "Node.js": {
+   "source": "downloads last month, npm",
+   "counts": {
+    "undici": 1631768401,
+    "node-fetch": 1362044723,
+    "gaxios": 761568956,
+    "axios": 650093984,
+    "follow-redirects": 643003643,
+    "got": 230378812,
+    "cross-fetch": 227357639,
+    "superagent": 152294633,
+    "request": 59113880,
+    "ky": 44997783
+   },
+   "in": [
+    "undici",
+    "node-fetch",
+    "gaxios",
+    "axios"
+   ],
+   "out": {
+    "follow-redirects": "adds one feature to a built-in client on the list",
+    "got": "14% of the first",
+    "cross-fetch": "14% of the first",
+    "superagent": "9% of the first",
+    "request": "4% of the first",
+    "ky": "3% of the first"
+   }
+  },
+  "Go": {
+   "source": "packages that import it, pkg.go.dev",
+   "counts": {
+    "github.com/go-resty/resty/v2": 6911,
+    "github.com/valyala/fasthttp": 5966,
+    "github.com/hashicorp/go-retryablehttp": 2589,
+    "github.com/parnurzeal/gorequest": 1333,
+    "github.com/imroc/req/v3": 737,
+    "github.com/dghubble/sling": 665
+   },
+   "in": [
+    "github.com/go-resty/resty/v2",
+    "github.com/valyala/fasthttp",
+    "github.com/hashicorp/go-retryablehttp"
+   ],
+   "out": {
+    "github.com/parnurzeal/gorequest": "19% of the first",
+    "github.com/imroc/req/v3": "11% of the first",
+    "github.com/dghubble/sling": "10% of the first"
+   }
+  },
+  "Java": {
+   "source": "artifacts that use it, mvnrepository.com, archived copy of 23 November 2025; the newest line of the same project is run",
+   "counts": {
+    "Apache HttpClient": 16235,
+    "OkHttp": 13397,
+    "retrofit": 6413,
+    "commons-httpclient": 3446
+   },
+   "in": [
+    "Apache HttpClient",
+    "OkHttp"
+   ],
+   "out": {
+    "retrofit": "needs a declared interface; takes no plain address",
+    "commons-httpclient": "21% of the first"
+   }
+  },
+  "Rust": {
+   "source": "downloads in 90 days, crates.io, category HTTP client",
+   "counts": {
+    "hyper": 374490200,
+    "reqwest": 342013942,
+    "hyper-util": 299640602,
+    "ureq": 118150112,
+    "cookie_store": 37391840,
+    "k8s-openapi": 30926849,
+    "kube-client": 30315488,
+    "reqwest-middleware": 28260275,
+    "eventsource-stream": 21757250,
+    "kube-runtime": 19444913,
+    "reqwest-retry": 15125594,
+    "reqwest-tracing": 11503785,
+    "attohttpc": 8877540,
+    "hyper-http-proxy": 8776100,
+    "http-auth": 7533290,
+    "gloo-net": 7455254,
+    "sfv": 7407782,
+    "curl": 6864079,
+    "http-types": 6270468,
+    "http-auth-basic": 4339611,
+    "rustify": 4089700,
+    "reqsign": 3939855,
+    "connectrpc": 3891400,
+    "octocrab": 3845039,
+    "jsonrpc-core": 2971987
+   },
+   "in": [
+    "reqwest",
+    "ureq"
+   ],
+   "out": {
+    "hyper": "engine: its page sends authors of programs to a higher client",
+    "hyper-util": "engine",
+    "cookie_store": "not a client",
+    "k8s-openapi": "9% of the first",
+    "kube-client": "9% of the first",
+    "reqwest-middleware": "8% of the first",
+    "eventsource-stream": "6% of the first",
+    "kube-runtime": "6% of the first",
+    "reqwest-retry": "4% of the first",
+    "reqwest-tracing": "3% of the first",
+    "attohttpc": "3% of the first",
+    "hyper-http-proxy": "3% of the first",
+    "http-auth": "2% of the first",
+    "gloo-net": "2% of the first",
+    "sfv": "2% of the first",
+    "curl": "2% of the first",
+    "http-types": "2% of the first",
+    "http-auth-basic": "1% of the first",
+    "rustify": "1% of the first",
+    "reqsign": "1% of the first",
+    "connectrpc": "1% of the first",
+    "octocrab": "1% of the first",
+    "jsonrpc-core": "1% of the first"
+   }
+  },
+  "Ruby": {
+   "source": "downloads in all, RubyGems",
+   "counts": {
+    "faraday": 1329824076,
+    "excon": 737892490,
+    "httpclient": 564666257,
+    "httparty": 505374438,
+    "rest-client": 500219106,
+    "typhoeus": 307295608,
+    "http": 225511165
+   },
+   "in": [
+    "faraday",
+    "excon",
+    "httpclient",
+    "httparty"
+   ],
+   "out": {
+    "rest-client": "fifth",
+    "typhoeus": "23% of the first",
+    "http": "17% of the first"
+   }
+  },
+  "PHP": {
+   "source": "installs last month, Packagist",
+   "counts": {
+    "guzzlehttp/guzzle": 45281753,
+    "symfony/http-client": 20800402,
+    "amphp/http-client": 3521127,
+    "rmccue/requests": 1496923,
+    "laminas/laminas-http": 1167676
+   },
+   "in": [
+    "guzzlehttp/guzzle",
+    "symfony/http-client"
+   ],
+   "out": {
+    "amphp/http-client": "8% of the first",
+    "rmccue/requests": "3% of the first",
+    "laminas/laminas-http": "3% of the first"
+   }
+  },
+  ".NET": {
+   "source": "downloads in all, NuGet",
+   "counts": {
+    "Microsoft.Extensions.Http": 3072628185,
+    "RestSharp": 647985298,
+    "Refit": 220806809,
+    "Flurl.Http": 140139093,
+    "RestEase": 40383291
+   },
+   "in": [
+    "RestSharp"
+   ],
+   "out": {
+    "Microsoft.Extensions.Http": "part of the built-in client",
+    "Refit": "needs a declared interface; takes no plain address",
+    "Flurl.Http": "22% of the first",
+    "RestEase": "6% of the first"
+   }
+  },
+  "Perl": {
+   "source": "distributions that depend on it, MetaCPAN",
+   "counts": {
+    "libwww-perl": 2393,
+    "Mojolicious": 1155,
+    "WWW-Mechanize": 294,
+    "Furl": 85
+   },
+   "in": [
+    "libwww-perl"
+   ],
+   "out": {
+    "Mojolicious": "a web framework",
+    "WWW-Mechanize": "12% of the first",
+    "Furl": "4% of the first"
+   }
+  }
+ },
+ "clients": 36
+}

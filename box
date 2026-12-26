@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# box install|run CMD...   third-party code sees a read-only system, a private /tmp and home, and one writable folder.
+# install: with network, writes /lab/env.  run: own network namespace with loopback only, /lab read-only, /lab/out writable.
+set -euo pipefail
+here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); mode=$1; shift
+a=(--unshare-all --die-with-parent --new-session --clearenv --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib /lib64 --symlink usr/bin /bin --symlink usr/bin /sbin
+   --proc /proc --dev /dev --tmpfs /tmp --dir /etc --ro-bind "$here/env/etc/passwd" /etc/passwd --ro-bind "$here/env/etc/hosts" /etc/hosts --ro-bind "$here/env/etc/nsswitch.conf" /etc/nsswitch.conf
+   --setenv LANG C.UTF-8 --setenv TERM dumb --chdir /lab)
+case $mode in
+install) a+=(--share-net --ro-bind /etc/ssl /etc/ssl --ro-bind /etc/ca-certificates /etc/ca-certificates --ro-bind /etc/resolv.conf /etc/resolv.conf --dir /lab
+   --bind "$here/env" /lab/env --bind "$here/clients" /lab/clients --setenv HOME /lab/env/home) ;;
+run) a+=(--ro-bind /etc/ssl /etc/ssl --ro-bind /etc/ca-certificates /etc/ca-certificates --dir /lab --ro-bind "$here/env" /lab/env --ro-bind "$here/clients" /lab/clients --ro-bind "$here/harness" /lab/harness --bind "$OUT" /lab/out --tmpfs /home --dir /home/u --setenv HOME /home/u) ;;
+esac
+E=/lab/env/root
+a+=(--setenv PATH "$E/bin:$E/python/bin:$E/node/bin:$E/go/bin:$E/ruby/bin:$E/jdk/bin:$E/dotnet:$E/php/bin:$E/perl/bin:$E/cargo/bin:/usr/bin")
+exec bwrap "${a[@]}" -- "$@"

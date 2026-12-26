@@ -1,0 +1,70 @@
+{
+ "H1": {
+  "held": true,
+  "n": 18,
+  "of": 36,
+  "who": [
+   "axios",
+   "curl",
+   "fasthttp",
+   "gaxios",
+   "go-nethttp",
+   "guzzle",
+   "java-httpclient",
+   "java-urlconnection",
+   "node-fetch",
+   "node-http",
+   "php-curl",
+   "requests",
+   "reqwest",
+   "resty",
+   "retryablehttp",
+   "ureq",
+   "urllib",
+   "wget"
+  ]
+ },
+ "H2": {
+  "held": true,
+  "n": 3,
+  "of": 36,
+  "who": [
+   "aiohttp",
+   "dotnet-httpclient",
+   "restsharp"
+  ]
+ },
+ "H3": {
+  "held": true,
+  "n": 20,
+  "of": 36,
+  "who": [
+   "apache-httpclient",
+   "axios",
+   "excon",
+   "faraday",
+   "http-tiny",
+   "httparty",
+   "httpclient",
+   "httpx",
+   "java-urlconnection",
+   "lwp",
+   "net-http",
+   "node-http",
+   "okhttp",
+   "php-streams",
+   "requests",
+   "symfony",
+   "undici",
+   "urllib",
+   "urllib3",
+   "wget"
+  ]
+ },
+ "H4": {
+  "held": true,
+  "n": 0,
+  "of": 83,
+  "who": []
+ }
+}

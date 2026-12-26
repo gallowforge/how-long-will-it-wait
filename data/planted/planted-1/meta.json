@@ -1,0 +1,281 @@
+{
+ "run": "planted-1",
+ "seconds": 22.0,
+ "kinds": "ABCDEO",
+ "variant": "plain",
+ "pairs": 36,
+ "started": "2026-12-25T17:57:58Z",
+ "kernel": "7.3.10-5-omarchy",
+ "net": {
+  "tcp_syn_retries": "6",
+  "tcp_syn_linear_timeouts": "4",
+  "tcp_keepalive_time": "7200",
+  "tcp_keepalive_intvl": "75",
+  "tcp_keepalive_probes": "9",
+  "tcp_retries2": "15"
+ },
+ "env": {
+  "PATH": "/lab/env/root/bin:/lab/env/root/python/bin:/lab/env/root/node/bin:/lab/env/root/go/bin:/lab/env/root/ruby/bin:/lab/env/root/jdk/bin:/lab/env/root/dotnet:/lab/env/root/php/bin:/lab/env/root/perl/bin:/lab/env/root/cargo/bin:/usr/bin",
+  "HOME": "/home/u",
+  "LANG": "C.UTF-8",
+  "BUNDLE_GEMFILE": "/lab/env/rb/Gemfile",
+  "BUNDLE_APP_CONFIG": "/lab/env/rb/.bundle",
+  "DOTNET_ROOT": "/lab/env/root/dotnet"
+ },
+ "commands": {
+  "idle3 A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20000/"
+  ],
+  "idle3 B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20001/"
+  ],
+  "idle3 C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20002/"
+  ],
+  "idle3 D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20003/"
+  ],
+  "idle3 E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20004/"
+  ],
+  "idle3 O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "idle3",
+   "http://127.0.0.1:20005/"
+  ],
+  "whole4 A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20006/"
+  ],
+  "whole4 B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20007/"
+  ],
+  "whole4 C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20008/"
+  ],
+  "whole4 D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20009/"
+  ],
+  "whole4 E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20010/"
+  ],
+  "whole4 O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "whole4",
+   "http://127.0.0.1:20011/"
+  ],
+  "again A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20012/"
+  ],
+  "again B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20013/"
+  ],
+  "again C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20014/"
+  ],
+  "again D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20015/"
+  ],
+  "again E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20016/"
+  ],
+  "again O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "again",
+   "http://127.0.0.1:20017/"
+  ],
+  "cut A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20018/"
+  ],
+  "cut B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20019/"
+  ],
+  "cut C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20020/"
+  ],
+  "cut D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20021/"
+  ],
+  "cut E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20022/"
+  ],
+  "cut O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "cut",
+   "http://127.0.0.1:20023/"
+  ],
+  "never A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20024/"
+  ],
+  "never B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20025/"
+  ],
+  "never C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20026/"
+  ],
+  "never D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20027/"
+  ],
+  "never E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20028/"
+  ],
+  "never O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "never",
+   "http://127.0.0.1:20029/"
+  ],
+  "leaves A": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20030/"
+  ],
+  "leaves B": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20031/"
+  ],
+  "leaves C": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20032/"
+  ],
+  "leaves D": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20033/"
+  ],
+  "leaves E": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20034/"
+  ],
+  "leaves O": [
+   "/usr/bin/python3",
+   "-I",
+   "/lab/harness/planted.py",
+   "leaves",
+   "http://127.0.0.1:20035/"
+  ]
+ },
+ "ended": "2026-12-25T17:58:24Z",
+ "watched": 27.2
+}

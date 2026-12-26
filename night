@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# The whole counted programme, one after the other. Resumes: a run with a meta.json is finished; one without is set aside and repeated whole.
+set -uo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"; mkdir -p data/raw data/broken
+go() { [ -f "data/raw/$1/meta.json" ] && return 0; [ -d "data/raw/$1" ] && mv "data/raw/$1" "data/broken/$1-$(date +%s)"; echo "$(date -u +%FT%TZ) $*"; ./run "$@" || echo "BROKE $1"; }
+go o1 20 O plain; go o2 20 O plain; go o3 20 O plain
+for i in 1 2 3; do go c$i 1205 ABCDE plain; done
+for i in 1 2 3; do go u$i 305 BEO usual; go r$i 305 BEO real; done
+for i in 1 2 3; do go x$i 305 BEO hard java-urlconnection; done  # the second line for HttpURLConnection; on 25 December started by hand beside l1, see PLAN.md
+S="urllib urllib3 requests httpx lwp http-tiny php-streams java-urlconnection apache-httpclient"
+for i in 1 2 3; do go s$i 305 BEO line $S; go j$i 305 BDEO real java-httpclient java-httpclient-25 java-httpclient-26; done  # added after the review
+go k1 40 O after; go k0 40 O uncancelled ${S/httpx /}
+go l1 19805 ABCDE plain
+echo "$(date -u +%FT%TZ) done"

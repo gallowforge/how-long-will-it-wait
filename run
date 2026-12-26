@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# run RUN SECONDS KINDS VARIANT [client ...] : one run of the bench, capped, in the sandbox. Raw data go to data/raw/RUN.
+set -euo pipefail
+here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); export OUT=${OUT:-$here/data/raw}; mkdir -p "$OUT"
+exec systemd-run --user --scope -q -p MemoryMax=3G -p MemorySwapMax=0 nice -n 10 "$here/box" run /usr/bin/python3 -I /lab/harness/bench.py "$@"

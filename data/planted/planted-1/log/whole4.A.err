@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 23, in <module>
+    else: call(*{"idle3": (3,), "cut": (3,), "whole4": (3, 4), "never": (None,)}[how])
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lab/harness/planted.py", line 8, in call
+    s = socket.socket(); s.settimeout(left()); s.connect((h, int(p))); s.sendall(b"GET / HTTP/1.1\r\nHost: x\r\n\r\n"); b = b""; need = None
+                                               ~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: timed out

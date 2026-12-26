@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 21, in <module>
+    try: call(3)
+         ~~~~^^^
+  File "/lab/harness/planted.py", line 11, in call
+    s.settimeout(left()); d = s.recv(65536)
+                              ~~~~~~^^^^^^^
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 22, in <module>
+    except TimeoutError: call(3)
+                         ~~~~^^^
+  File "/lab/harness/planted.py", line 11, in call
+    s.settimeout(left()); d = s.recv(65536)
+                              ~~~~~~^^^^^^^
+TimeoutError: timed out

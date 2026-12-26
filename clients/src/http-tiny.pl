@@ -1,0 +1,11 @@
+use HTTP::Tiny;
+real|alarm 5;
+plain|my $response = HTTP::Tiny->new->get($ARGV[0]);
+usual|my $response = HTTP::Tiny->new(timeout => 5)->get($ARGV[0]);
+real|my $response = HTTP::Tiny->new->get($ARGV[0]);
+line|alarm 5;
+line|my $response = HTTP::Tiny->new->get($ARGV[0]);
+line|alarm 0;
+die "Failed! $response->{status} $response->{content}" unless $response->{success};
+print $response->{content};
+after|$| = 1; print "\n"; sleep 8; print "still alive\n";

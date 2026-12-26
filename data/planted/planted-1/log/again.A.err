@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 21, in <module>
+    try: call(3)
+         ~~~~^^^
+  File "/lab/harness/planted.py", line 8, in call
+    s = socket.socket(); s.settimeout(left()); s.connect((h, int(p))); s.sendall(b"GET / HTTP/1.1\r\nHost: x\r\n\r\n"); b = b""; need = None
+                                               ~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/lab/harness/planted.py", line 22, in <module>
+    except TimeoutError: call(3)
+                         ~~~~^^^
+  File "/lab/harness/planted.py", line 8, in call
+    s = socket.socket(); s.settimeout(left()); s.connect((h, int(p))); s.sendall(b"GET / HTTP/1.1\r\nHost: x\r\n\r\n"); b = b""; need = None
+                                               ~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: timed out

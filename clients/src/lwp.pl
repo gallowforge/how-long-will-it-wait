@@ -1,0 +1,15 @@
+use LWP::UserAgent;
+real|alarm 5;
+plain|my $ua = LWP::UserAgent->new;
+usual|my $ua = LWP::UserAgent->new(timeout => 5);
+real|my $ua = LWP::UserAgent->new;
+line|my $ua = LWP::UserAgent->new;
+plain|my $response = $ua->get($ARGV[0]);
+usual|my $response = $ua->get($ARGV[0]);
+real|my $response = $ua->get($ARGV[0]);
+line|alarm 5;
+line|my $response = $ua->get($ARGV[0]);
+line|alarm 0;
+die $response->status_line . "\n" unless $response->is_success;
+print $response->decoded_content;
+after|$| = 1; print "\n"; sleep 8; print "still alive\n";

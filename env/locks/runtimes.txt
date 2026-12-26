@@ -1,0 +1,11 @@
+curl 8.24.0 (x86_64-pc-linux-gnu) libcurl/8.24.0 OpenSSL/4.1.1 zlib/1.4 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 nghttp2/1.71.0
+GNU Wget 1.25.0 built on linux-gnu.
+Python 3.15.3
+v26.15.1
+go version go1.27.5 linux/amd64
+openjdk version "27.0.1.1" 2026-11-17
+rustc 1.101.0 (4fe83d837 2026-12-22)
+ruby 4.1.0 (2026-12-25 revision 149c31e378) +PRISM [x86_64-linux]
+PHP 8.6.1 (cli) (built: Dec 25 2026 17:46:08) (NTS)
+11.0.101
+perl v5.44.0 LWP 6.83 HTTP::Tiny 0.096

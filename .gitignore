@@ -1,0 +1,15 @@
+# made by the commands of the README
+/env/*
+!/env/install.sh
+!/env/fetch.sh
+!/env/SHA256SUMS
+!/env/etc
+!/env/locks
+/data/raw/
+/data/broken/
+/page/work/
+__pycache__/
+paper-kit/.venv/
+paper-kit/.tools/
+paper-kit/.work/
+paper-kit/out/

@@ -1,0 +1,27 @@
+2026-12-25T19:20:43Z o1 20 O plain
+o1: 37 pairs, 5 s
+2026-12-25T19:20:48Z o2 20 O plain
+o2: 37 pairs, 5 s
+2026-12-25T19:20:53Z o3 20 O plain
+o3: 37 pairs, 5 s
+2026-12-25T19:20:58Z c1 1205 ABCDE plain
+c1: 185 pairs, 1230 s
+2026-12-25T19:41:28Z c2 1205 ABCDE plain
+c2: 185 pairs, 1230 s
+2026-12-25T20:01:58Z c3 1205 ABCDE plain
+c3: 185 pairs, 1230 s
+2026-12-25T20:22:29Z u1 305 BEO usual
+u1: 108 pairs, 320 s
+2026-12-25T20:27:48Z r1 305 BEO real
+r1: 108 pairs, 19 s
+2026-12-25T20:28:08Z u2 305 BEO usual
+u2: 108 pairs, 320 s
+2026-12-25T20:33:28Z r2 305 BEO real
+r2: 108 pairs, 61 s
+2026-12-25T20:34:29Z u3 305 BEO usual
+u3: 108 pairs, 320 s
+2026-12-25T20:39:49Z r3 305 BEO real
+r3: 108 pairs, 22 s
+2026-12-25T20:40:10Z l1 19805 ABCDE plain
+l1: 185 pairs, 19830 s
+2026-12-26T02:10:41Z done
