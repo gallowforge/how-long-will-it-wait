@@ -50,6 +50,8 @@ ONLY = {"java-httpclient": "from Java 26"}  # a line that needs a newer runtime 
 for e in ROWS:
     assert e["limit"]["B"] and e["limit"]["E"], f'{e["id"]}: the tested line did not end the call'
 V["still"] = sum(e["at"]["B"]["waiting"] for e in ROWS)
+V["alive"] = sum(e["at"]["B"]["waiting"] and e["at"]["B"]["keepalive"] is not None for e in ROWS)
+V["ends"] = sum(bool(e["ends"]) for e in ROWS)
 counts = [sum(e["group"] == g for e in ROWS) for g in range(3)]
 heads = [t.format(**V) for t in W.GROUPS]
 
@@ -168,7 +170,7 @@ alt = f"{len(ROWS)} HTTP clients in {len({e['lang'] for e in ROWS}) - 1} languag
 M, PW = 30, 595.28
 draft = f'#place(top + right, text(size: 8pt, weight: 600, fill: rgb("#b8480b"), {json.dumps(a.draft)}))' if a.draft else ""
 (work / "sheet.typ").write_text(f'''#set document(title: {json.dumps(W.TITLE)}, author: "Ali Husain", description: {json.dumps(alt)}, date: datetime(year: 2026, month: 12, day: 26))
-#set page(paper: "a4", margin: (x: {M}pt, top: 26pt, bottom: 22pt))
+#set page(paper: "a4", margin: (x: {M}pt, top: 20pt, bottom: 16pt))
 #set text(font: "Geist", size: 7.4pt, fill: rgb("#36404d"), lang: "en", hyphenate: false)
 #set par(leading: 3pt, spacing: 4.4pt, justify: false)
 #show raw: set text(font: "JetBrains Mono", size: 1.12em, features: (calt: 0))
@@ -178,9 +180,9 @@ draft = f'#place(top + right, text(size: 8pt, weight: 600, fill: rgb("#b8480b"),
 #block(below: 8pt, text(size: 10pt, weight: 500, fill: rgb("#0b0e13"))[{typ(W.SUB.format(**V))}])
 #block(below: 9pt)[{typ(notes[0][1])}]
 #image("chart.svg", width: 100%, alt: {json.dumps(alt)})
-#v(5pt)
-#grid(columns: (1fr, 1fr, 1.16fr), column-gutter: 16pt, ..({", ".join("[" + " ".join(f'#block(breakable: false, below: 6pt)[#text(weight: 600, fill: rgb("#0b0e13"))[{notes[i][0]}.] {typ(notes[i][1])}]' for i in col) + "]" for col in ((1,), (2, 5), (3, 4)))}))
-#place(bottom, text(size: 7pt, fill: rgb("#5a6370"))[Ali Husain · gallowforge.dev · 26 December 2026 · {W.STATE}])
+#v(3pt)
+#grid(columns: (1fr, .86fr, 1.28fr), column-gutter: 16pt, ..({", ".join("[" + " ".join(f'#block(breakable: false, below: 6pt)[#text(weight: 600, fill: rgb("#0b0e13"))[{notes[i][0]}.] {typ(notes[i][1])}]' for i in col) + "]" for col in ((1,), (2, 5), (3, 4)))}))
+#place(bottom, text(size: 7pt, fill: rgb("#5a6370"))[Ali Husain · gallowforge.dev · 26 December 2026 · {W.STATE} · {W.VERSION}])
 ''')
 pdf = OUT / "how-long-will-it-wait.pdf"
 subprocess.run([tool("typst"), "compile", "--ignore-system-fonts", "--font-path", str(KIT / "fonts/print"), "--creation-timestamp", "1798243200", str(work / "sheet.typ"), str(pdf)], check=True)
