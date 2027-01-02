@@ -61,7 +61,7 @@ Each line limits the **whole call** to 5 s; put in your own number. It was run t
 
 ‡ from Java 26. On Java 25 the same line ended the silent call, but on the drip and on half an answer the client was still waiting after 5 minutes, three times out of three.
 
-`…` stands for code of your own; the name in the first column opens the whole program. In those files `plain|` marks the call without a timeout, and `line|`, or `real|` where there is none, the tested line.
+`…` stands for code of your own; the name in the first column opens the whole program. In those files `plain|` marks the call without a timeout (4 of the 34 have no such mark: there the call is the same in every program), and `line|`, or `real|` where there is no `line|`, the tested line.
 
 ## Make the page again
 
