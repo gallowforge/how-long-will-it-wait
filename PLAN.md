@@ -34,28 +34,28 @@ beside each measurement; whether they agree is worked out from the quoted number
 
 ---
 
-**Note of 25 December 2026, 21:02 (UTC+3), before the counted run.** The scope was cut: no research paper comes out of this study, only a one-page reference chart. Reason: a search for earlier
+**Note of 25 December 2026, 18:02 (UTC, as are all times in these notes), before the counted run.** The scope was cut: no research paper comes out of this study, only a one-page reference chart. Reason: a search for earlier
 work, finished after this plan was stamped, found the centre of the question already measured. Violetta Pidvolotska's study of timeouts in generated code (doi:10.5281/zenodo.24447081 and
 10.5281/zenodo.24447083, 22 November 2026) ran the default call of 15 HTTP libraries, 13 of them on this list, against a server that takes the request and says nothing and one that drips, for up
 to 330 s. It shows that most of those defaults do not end in that time and that a limit between two bytes does not stop a drip. We read its repository and data, not the manuscript.
 The runs, the clients, the servers and the programs that judge them stay as planned. The predictions are still judged and kept in `data/verdicts.json`, but the page has no section on them.
 Added: a comparison with that study for the shared clients. The text above this line is unchanged; `PLAN-as-stamped.md` is the file the time stamp belongs to.
 
-**Note of 25 December 2026, 22:42, during the second counted run.** In run c1 the pair Apache HttpClient on A has no start: the kernel's table was read, but the bench leaves out the port numbers of its own
+**Note of 25 December 2026, 19:42, during the second counted run.** In run c1 the pair Apache HttpClient on A has no start: the kernel's table was read, but the bench leaves out the port numbers of its own
 filler sockets, and a client that is given one of these numbers is left out with them. That is the likely reason; the client ended with code 1 after 135 s like its neighbours. The bench is not changed between counted
 runs. Such a reading is left out and named, and the median is taken over the other two.
 
-**Note of 25 December 2026, 23:41, after the advice runs, during the long run.** For Java's HttpURLConnection the limit on the whole call that this study had picked, `disconnect()` from a timer, did not hold: on E it
+**Note of 25 December 2026, 20:41, after the advice runs, during the long run.** For Java's HttpURLConnection the limit on the whole call that this study had picked, `disconnect()` from a timer, did not hold: on E it
 needed 6, 54 and 14 s, and the program then passed the cut answer on as whole. A second line, `System.exit(1)` from a timer, was tested the same way on B, E and O (runs x1 to x3) and held. The page shows the second line and names the
 failure of the first. The other 35 lines ended the call in every run.
 
-**Note of 26 December 2026, 05:11, after the long run.** `judge.py` as stamped counted for H4 every pair of the long run and printed "refuted, 57 of 140". The plan speaks only of pairs that were still waiting after 20 minutes; the
+**Note of 26 December 2026, 02:11, after the long run.** `judge.py` as stamped counted for H4 every pair of the long run and printed "refuted, 57 of 140". The plan speaks only of pairs that were still waiting after 20 minutes; the
 long run had started all pairs again, and those 57 are the clients that give up early in every run. With the plan's condition added, the program counts the pairs the sentence names. Both outcomes are reported.
 
-**Note of 26 December 2026, 05:15.** The times of the four notes above are corrected. They were written by hand and said 21:10, 22:45, 23:50 and 05:20, each some minutes later than the commit that holds the note; now each has the time of
-its commit (21:02, 22:42, 23:41, 05:11). No order changes: the scope was cut before the first counted trial, which began at 22:20.
+**Note of 26 December 2026, 02:15.** The times of the four notes above are corrected. They were written by hand and said, in UTC, 18:10, 19:45, 20:50 and 02:20, each some minutes later than the commit that holds the note; now each has the time of
+its commit (18:02, 19:42, 20:41, 02:11). No order changes: the scope was cut before the first counted trial, which began at 19:20.
 
-**Note of 26 December 2026, 05:21, after a review of the finished page, before the runs it names.** A reader of our own who had not seen the work before recounted the results from the raw events (they match) and found faults in the advice, not in the
+**Note of 26 December 2026, 02:21, after a review of the finished page, before the runs it names.** A reader of our own who had not seen the work before recounted the results from the raw events (they match) and found faults in the advice, not in the
 measurements. What is added because of that, and was not in the plan:
 1. Runs j1 to j3 (305 s, servers B, D, E and O): the tested program of Java's HttpClient on Java 25, the newest long-term release, and on Java 26, beside Java 27.
 2. Runs s1 to s3 (305 s, B, E and O): the lines that were never cancelled, now with their cancel after the call (`signal.alarm(0)`, `alarm 0`, `pcntl_alarm(0)`, `timer.cancel()`), and for httpx `asyncio.timeout` round its AsyncClient.
@@ -64,6 +64,6 @@ measurements. What is added because of that, and was not in the plan:
 fillers. What became of the pair does not rest on that look.
 5. `analyse.py` rounds to four decimals instead of two, because the page rounded a second time: aiohttp's tested line on the drip is 5.449 s, printed as 5.5 and now as 5.4.
 
-**Note of 26 December 2026, 05:30, after those runs.** Java 25: the line ended the call on B after 5 s; on D and E the client was still waiting after 5 minutes in all three runs. On Java 26 and 27 it ended all of them after 5 s, so the
+**Note of 26 December 2026, 02:30, after those runs.** Java 25: the line ended the call on B after 5 s; on D and E the client was still waiting after 5 minutes in all three runs. On Java 26 and 27 it ended all of them after 5 s, so the
 page says "from Java 26". The nine new lines ended every call on B and E after about 5.0 s, HttpURLConnection after 5.3 s. In k1 all 36 programs lived on. In k0 seven of the eight earlier lines ended a healthy program after 5 s (Apache HttpClient's did
 not), so the page prints the new ones. The page no longer says "the first example of each client's documentation": `clients/DOCS.md` gives the pages, and for some clients the first example sets a limit or another option, which we left out.
