@@ -80,7 +80,7 @@ python3 show.py data/raw/try
 ```
 
 ```
-./night                                     # the whole programme, about 8 hours, into data/raw/
+./night                                     # the whole programme, about 7 hours, into data/raw/
 python3 analyse.py; python3 judge.py; page/build
 ```
 
