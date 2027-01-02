@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use the data, the programs or the chart, please cite it."
 title: "How long will it wait? 36 HTTP clients, no timeout set, and a server that goes silent"
 type: dataset
-version: "1.0"
-date-released: "2026-12-26"
+version: "1.1"
+date-released: "2026-12-26"  # the day of version 1.0
 authors:
   - family-names: Husain
     given-names: Ali
