@@ -12,7 +12,7 @@
 - **16** gave up on that server, but not on one that sends a byte every 2 s.
 - **3** gave up by themselves on both.
 
-**The limits.** A list, not a sample: the 36 were picked from what ships with each language and from usage counts, so 17 of 36 is not a share of programs in use. "Still waiting" ends where the watch ended. The 5.5 hours were watched once; three shorter runs lasted 20 minutes each. The server's machine stayed up; only its program went silent. 10 of the 17 had keep-alive switched on and might end the call if the machine itself vanished. That was not tried. GET over HTTP/1.1, no proxy, no name lookup. Linux, loopback, no TLS, the newest stable versions of 25 December 2026. The drip promised 1,000,000 bytes; a stream without a length was not tried.
+**The limits.** A list, not a sample: the 36 were picked from what ships with each language and from usage counts, so 17 of 36 is not a share of programs in use. "Still waiting" ends where the watch ended. The 5.5 hours were watched once; three shorter runs lasted 20 minutes each. The server's machine stayed up; only its program went silent. 10 of the 17 had TCP keep-alive switched on and might end the call if the machine itself vanished. That was not tried. GET over HTTP/1.1, no proxy, no name lookup. Linux, loopback, no TLS, the newest stable versions of 25 December 2026. The drip promised 1,000,000 bytes; a stream without a length was not tried.
 
 ## The lines to copy
 
