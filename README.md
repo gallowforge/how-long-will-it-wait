@@ -16,7 +16,7 @@
 
 ## The lines to copy
 
-Each line limits the **whole call** to 5 s; put in your own number. It was run three times on the silent server and on the drip. After a good answer the program must also live on, and with each of these lines it did. An honest slow answer is cut as well. "Still waiting" means after 5.5 hours.
+Each line was run three times on the silent server and on the drip, and ended the **whole call** after about 5 s (medians: 5.0 to 5.6 s); put in your own number. 7 lines (†) end the whole program, not only the call: they fit a script, not a server. 4 use Ruby's `Timeout`, which Ruby's documentation says "cannot be relied on to enforce timeouts for untrusted blocks". For httpx the line changes the program to the async client. After a good answer the program must also live on, and with each of these lines it did. An honest slow answer is cut as well. "Still waiting" means after 5.5 hours.
 
 | Client | Version | Nothing set, silence | Nothing set, drip | The line | With it: silence, drip |
 |---|---|---|---|---|---|
